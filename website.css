@@ -63,7 +63,7 @@ a{
 
 .logo img{
 
-    height:70px;
+    height:60px;
     width:auto;
 
 }
@@ -185,7 +185,7 @@ HERO SECTION
 
 .hero-section{
 
-height:92vh;
+height:100vh;
 
 display:flex;
 
@@ -209,7 +209,7 @@ background-size:cover;
 
 background-position:center;
 
-background-attachment:fixed;
+background-repeat: no-repeat;
 
 color:white;
 
@@ -356,11 +356,12 @@ RESPONSIVE
 @media(max-width:768px){
 
 .navbar{
-
-flex-direction:column;
-
-padding:20px;
-
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    padding: 15px;
 }
 
 .nav-links{
@@ -383,9 +384,9 @@ font-size:2.6rem;
 
 .hero-section{
 
-height:auto;
+min-height:100vh;
 
-padding:120px 25px;
+padding:120px 20px 60px;
 
 }
 
