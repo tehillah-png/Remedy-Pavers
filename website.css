@@ -355,6 +355,26 @@ RESPONSIVE
 
 @media(max-width:768px){
 
+    .menu-toggle{
+    display: block;
+}
+
+.nav-links{
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    margin-top: 20px;
+}
+
+.nav-links.active{
+    display: flex;
+}
+
+.btn-primary{
+    display: none;
+}
+
 .navbar{
     display: flex;
     flex-direction: column;
@@ -405,6 +425,17 @@ grid-template-columns:1fr 1fr;
 }
 
 }
+/* ===============================
+   HAMBURGER MENU
+================================= */
+
+.menu-toggle{
+    display: none;
+    font-size: 32px;
+    cursor: pointer;
+    color: var(--dark);
+    user-select: none;
+}
 .about-section{
     background:#ffffff;
 }
@@ -439,6 +470,8 @@ grid-template-columns:1fr 1fr;
     border-radius:30px;
     font-weight:600;
     box-shadow:var(--shadow);
+    width: auto;
+    height: auto;
 }
 
 .about-text{
